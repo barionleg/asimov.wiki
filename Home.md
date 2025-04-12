@@ -10,3 +10,10 @@ https://barionleg.github.io/asimov/index.html
 audiobooks & pdf:
 
 ![image](https://github.com/user-attachments/assets/a151866a-b664-4e8d-8d27-f9b3b0805274)
+
+
+
+[Cosmoanaljusic* things](https://github.com/aibolem/WebWorldWind/wiki)
+
+
+* Cosmoanalitiqueвa is almost Cosmoanaljusic 
