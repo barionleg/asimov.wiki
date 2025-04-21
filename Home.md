@@ -2,10 +2,12 @@
 
 _ noc omment!
 
-The kinetics of the reaction inactivation of tyrosinase during its catalysis of the aerobic oxidation of catechol
+[The kinetics of the reaction inactivation of tyrosinase during its catalysis of the aerobic oxidation of catechol
+](https://www.google.com/search?sca_esv=2d77d5a7ae89fe5c&sxsrf=AHTn8zqSCpJRS0zKBbGiiun-u5BVzQulDA:1745221691373&q=The+kinetics+of+the+reaction+inactivation+of+tyrosinase+during+its+catalysis+of+the+aerobic+oxidation+of+catechol&udm=2&fbs=ABzOT_DDfJxgmsKFIwrWKcoyw2RfPZ2ToNvR6aZyWpyyI5dEAuMRXv6BiEBAT_OnLWHiq2agMuToztl6TRI3vDY-4sx9reDMUgq_KR_YENpebXDdC3mZBEk_utxqa3SpyaCbr2vWa71tnKGXZfOJUnO1_EUAOZnpl2uPE6o7mbgVm-EDfA6oSdHyRYiTuzwE4g-WLSbbjou2&sa=X&ved=2ahUKEwiBvt-30eiMAxWhcKQEHX4FPDkQtKgLegQIFBAB&biw=1326&bih=615&dpr=1)
 
-Кинетика реакции инактивации торозиназы при катализе аэробного окисления катехола
 
+[Кинетика реакции инактивации торозиназы при катализе аэробного окисления катехола
+](https://www.google.com/search?sca_esv=2d77d5a7ae89fe5c&sxsrf=AHTn8zqlqNSILCWRLypiZMGXJdq7RYhBLQ:1745222714841&q=%D1%80%D0%B5%D0%B0%D0%BA%D1%86%D0%B8%D0%B8+%D0%B8%D0%BD%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D0%B8+%D1%82%D0%B8%D1%80%D0%BE%D0%B7%D0%B8%D0%BD%D0%B0%D0%B7%D1%8B&spell=1&sa=X&ved=2ahUKEwjzmuOf1eiMAxWrU6QEHZLPJTUQBSgAegQIDRAB&biw=1326&bih=615&dpr=1)
 https://biokhimija.ru/obmen-aminokislot/obezvrezhivanie-aminov.html
 
 [Тирозиназа
