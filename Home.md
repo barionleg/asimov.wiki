@@ -6,6 +6,8 @@ _ noc omment!
 
 ![image](https://github.com/user-attachments/assets/d5a289d8-f257-47c4-894a-233b88a9c151)
 
+[იქ ნიკს უ₽ალ Лопухинки](https://ru.wikipedia.org/wiki/Радоновые_ванны)
+
 Радоновое озеро недалеко от Лопухинки (битЛёвöЛенიнгРОтсскаЯ Д'вобласть ДвÅÆЭРmитA.g.)
 
 ТнеЗИС тОД АЗИМОВА
