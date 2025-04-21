@@ -1,6 +1,15 @@
 [Welcome to the asimov wiki!](https://github.com/barionleg/asimov/wiki/Home/)
 
-_ no comment!
+_ noc omment!
+
+The kinetics of the reaction inactivation of tyrosinase during its catalysis of the aerobic oxidation of catechol
+
+Кинетика реакции инактивации торозиназы при катализе аэробного окисления катехола
+
+https://biokhimija.ru/obmen-aminokislot/obezvrezhivanie-aminov.html
+
+[Тирозиназа
+](https://ru.wikipedia.org/wiki/Тирозиназа)
 
 https://barionleg.github.io/asimov/index.html
 
@@ -17,3 +26,40 @@ audiobooks & pdf:
 
 
 * Cosmoanalitiqueвa is almost Cosmoanaljusic 
+
+
+[Кинетика реакции инактивации торозиназы при катализе аэробного окисления катехола](https://web.archive.org/web/20250306010733/https://search.worldcat.org/title/609476547)
+
+
+
+[Нейромедиаторы живут недолго](https://biokhimija.ru/obmen-aminokislot/obezvrezhivanie-aminov.html)
+
+Существуют два способа инактивации биогенных аминов - дезаминирование и метилирование.
+
+Дезаминирование протекает с образованием свободного аммиака и с участием ФАД. Катализирует реакцию моноаминоксидаза, она обнаружена во многих тканях, но наиболее активна в печени, желудке, почках, кишечнике, нервной ткани.
+
+![image](https://github.com/user-attachments/assets/44b1e1d4-da0f-4408-9523-1993cee935ba)
+
+
+Реакция с участием моноаминоксидазы 
+
+Метилирование биогенного амина происходит при наличии у него гидроксильной группы (дофамин, серотонин). В реакции принимает участие активная форма метионина – S-аденозилметионин (SAM), образуется метилированная форма амина и S-аденозилгомоцистеин (SАГ).
+
+![image](https://github.com/user-attachments/assets/54a541ff-07fb-4d1b-b9f8-1f9a6bbbb215)
+
+Реакция метилирования 
+
+Например, дофамин может обезвреживаться обоими указанными выше способами с образованием промежуточных метаболиов: 3,4-дигидроксифенилуксусной кислоты или 3-метокситирамина. Оба эти вещества превращаются в гомованилиновую кислоту.
+
+![image](https://github.com/user-attachments/assets/b185ce92-c450-4580-8431-40de62be67f4)
+
+
+
+![image](https://github.com/user-attachments/assets/dc8b1301-7253-4e52-bd2f-1f7eeef6cefe)
+
+
+бАРЙОН НОИКАu
+
+[BARYON HONKAi](https://honkai-star-rail-fr.fandom.com/fr/wiki/Baryon)
+
+![image](https://github.com/user-attachments/assets/591ea3d5-f385-4496-9edb-894a1d600839)
