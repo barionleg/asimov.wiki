@@ -14,3 +14,4 @@ https://barionleg.github.io/zx-spectrum/catalog.html
 https://github.com/barionleg/zx-spectrum/wiki/Home/
 
 https://github.com/barionleg/zx-spectrum/releases/edit/1.0
+
