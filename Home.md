@@ -1,6 +1,12 @@
 [Welcome to the asimov wiki!](https://github.com/barionleg/asimov/wiki/Home/)
 
+ЯRAძiOhოв монтbuнАРр
+
 _ noc omment!
+
+![image](https://github.com/user-attachments/assets/d5a289d8-f257-47c4-894a-233b88a9c151)
+
+Радоновое озеро недалеко от Лопухинки (битЛёвöЛенიнгРОтсскаЯ Д'вобласть ДвÅÆЭРmитA.g.)
 
 ТнеЗИС тОД АЗИМОВА
 
