@@ -42,45 +42,85 @@
 Книги автора:
 
 Книги автора [Серия: Детектив Элайдж Бейли и робот Дэниел Оливо](http://loveread.ec/series-books.php?id=2100)
+
 [ Зеркальное отражение](http://loveread.ec/view_global.php?id=107141)
+
 [1. Стальные пещеры](http://loveread.ec/view_global.php?id=15376)
+
 [2. Обнаженное солнце](http://loveread.ec/view_global.php?id=15377)
+
 [3. Роботы зари [= Роботы утренней зари ]](http://loveread.ec/view_global.php?id=15378)
+
 [4. Роботы и Империя](http://loveread.ec/view_global.php?id=15379)
+
 Книги автора [Серия: Лакки Старр](http://loveread.ec/series-books.php?id=9289)
+
 [1. Дэвид Старр, космический рейнджер](http://loveread.ec/view_global.php?id=74315)
+
 [2. Лакки Старр и пираты астероидов](http://loveread.ec/view_global.php?id=75237)
+
 [3. Лакки Старр и океаны Венеры](http://loveread.ec/view_global.php?id=76201)
+
 [4. Лакки Старр и большое солнце Меркурия](http://loveread.ec/view_global.php?id=77148)
+
 [5. Лаки Старр и спутники Юпитера](http://loveread.ec/view_global.php?id=80614)
+
 [6. Лакки Старр и кольца Сатурна](http://loveread.ec/view_global.php?id=78380)
+
 Книги автора [Серия: Научно-популярная библиотека Айзека Азимова](http://loveread.ec/series-books.php?id=9220)
+
 [ Темные века. Раннее Средневековье в хаосе войн](http://loveread.ec/view_global.php?id=73579)
+
 [ Римская республика. От семи царей до республиканского правления](http://loveread.ec/view_global.php?id=73580)
+
 [ Римская империя. Величие и падение Вечного города](http://loveread.ec/view_global.php?id=73581)
+
 [ Расы и народы. Ген, мутация и эволюция человека](http://loveread.ec/view_global.php?id=73582)
+
 [ История Франции. От Карла Великого до Жанны д'Арк](http://loveread.ec/view_global.php?id=73583)
+
 [ История Англии. От ледникового периода до Великой хартии вольностей](http://loveread.ec/view_global.php?id=73584)
+
 [ Египтяне. От древней цивилизации до наших дней](http://loveread.ec/view_global.php?id=73585)
+
 Книги автора [Серия: Транторианская империя](http://loveread.ec/series-books.php?id=10229)
+
 [ Галактическая империя](http://loveread.ec/view_global.php?id=83175)
+
 [2. Космические течения ](http://loveread.ec/view_global.php?id=80758)
+
 [2. Камешек в небе](http://loveread.ec/view_global.php?id=81596)
+
 Книги автора Вне серий
 [Академия и Земля](http://loveread.ec/view_global.php?id=33914)
+
 [Академия и Империя](http://loveread.ec/view_global.php?id=75312)
+
 [Вторая Академия](http://loveread.ec/view_global.php?id=33951)
+
 [Двухсотлетний человек](http://loveread.ec/view_global.php?id=15284)
+
 [Звезды как пыль](http://loveread.ec/view_global.php?id=31108)
+
 [Инферно](http://loveread.ec/view_global.php?id=386)
+
 [Калибан](http://loveread.ec/view_global.php?id=342)
+
 [Конец вечности](http://loveread.ec/view_global.php?id=343)
+
 [Немезида](http://loveread.ec/view_global.php?id=345)
+
 [Норби](http://loveread.ec/view_global.php?id=71912)
+
 [Популярная физика. От архимедова рычага до квантовой теории](http://loveread.ec/view_global.php?id=73161)
+
 [Путь марсиан](http://loveread.ec/view_global.php?id=349)
+
 [Сами боги](http://loveread.ec/view_global.php?id=351)
+
 [Три закона роботехники](http://loveread.ec/view_global.php?id=340)
+
 [Фантастическое путешествие](http://loveread.ec/view_global.php?id=352)
+
 [Я, робот](http://loveread.ec/view_global.php?id=79589)
 
