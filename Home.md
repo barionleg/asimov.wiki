@@ -1,5 +1,8 @@
 [Welcome to the barionleg asimov wiki!](https://github.com/barionleg/asimov/wiki/Home/)
 
+
+# the trophy's are returning  (on Physic Chemie enad dialect Pycckuü from my Nordic Grandma: трофей возвращаются'ო ), and my duty are to collect and understand them by owners genetic way, to explain in best for next generations ... 
+
 barionleg asimov
 
 ЯRAძiOhოв монтbuнАРр
