@@ -1529,3 +1529,9 @@ doubleword-ის მნიშვნელობის რეგისტრა�
 00	FF 2F 00	ტრეკის დასასრული
 [დაბრუნება CSW2-ის მთავარ გვერდზე](https://aibolem.github.io/harmonyhelper/index.html)
 დასასრული.
+
+
+
+https://tuneonmusic.com/music-tools/midi-to-audio/
+
+https://chromewebstore.google.com/detail/midi-to-mp3-converter/nedkchndenjhkoglaabmpmaobmcnfckl
